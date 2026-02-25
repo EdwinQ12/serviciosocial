@@ -1,0 +1,81 @@
+body {
+    background-image: url('https://universidadesdemexico.mx/logos/original/logo-universidad-tecnologica-de-coahuila.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 800px; /* Aumentamos el ancho máximo */
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo blanco semitransparente */
+    border-radius: 8px;
+}
+
+h2 {
+    color: #028e3b;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600; /* Aumentando el grosor de la fuente */
+}
+
+.form-label {
+    color: #028e3b;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600; /* Aumentando el grosor de la fuente */
+}
+
+.form-control, .form-select {
+    border-radius: 5px;
+    border: 1px solid #028e3b;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500; /* Aumentando el grosor de la fuente */
+}
+
+.btn-primary {
+    background-color: #028e3b;
+    border-color: #028e3b;
+}
+
+.btn-primary:hover {
+    background-color: #026d2d;
+    border-color: #026d2d;
+}
+
+.btn-primary:focus {
+    box-shadow: 0 0 0 0.25rem rgba(2, 142, 59, 0.5);
+}
+
+/* Personalización del botón de alerta */
+.swal2-confirm {
+    background-color: #028e3b !important;
+    border-color: #028e3b !important;
+}
+
+.swal2-confirm:hover {
+    background-color: #026d2d !important;
+    border-color: #026d2d !important;
+}
+
+.swal2-title {
+    font-family: 'Roboto', sans-serif;
+}
+
+.swal2-popup {
+    font-family: 'Roboto', sans-serif;
+}
+.navbar {
+    background-color: #028e3b;
+}
+
+.navbar-brand {
+    color: #fff !important;
+}
+.navbar-nav {
+    margin-left: auto;
+}
